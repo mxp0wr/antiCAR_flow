@@ -1,0 +1,28 @@
+# Exact environment used for the analysis in the accompanying manuscript.
+# Python 3.12.12
+#
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#   jupyter lab antiCAR_flow_analysis.ipynb
+#
+# Versions are pinned deliberately. Mixed-model results in particular depend on the
+# statsmodels version, so a different release may not reproduce the reported estimates
+# exactly.
+
+# --- core analysis ---
+pandas==2.3.3
+numpy==1.26.4
+scipy==1.13.1
+statsmodels==0.14.2
+patsy==0.5.6          # formula parsing used by statsmodels mixedlm
+
+# --- plotting ---
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# --- reading the .xlsx input table ---
+openpyxl==3.1.5
+
+# --- running the notebook ---
+jupyterlab==4.2.5
+ipykernel==6.29.5

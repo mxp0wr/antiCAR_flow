@@ -2,7 +2,7 @@
 Analysis code accompanying:
 > Chen, Reynolds, Koch *et al.* **Anti-CAR immunity impedes GD2-CAR T cell therapy in diffuse midline glioma.** *Nature* (2026). doi:`<DOI>`
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24664760.svg)](https://doi.org/10.5281/zenodo.24664760)
+[![DOI](https://zenodo.org/badge/github/1477116454.svg)](https://doi.org/10.5281/zenodo.24666491)
 
 Python-based processing, statistical analysis and visualization of flow cytometry data (FlowJo outputs) that are reported in the Paper. Data are T cell responses from GD2 CAR T cell-treated patients (and healthy controls) against a GD2 CAR peptide library.
 
